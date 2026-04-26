@@ -1,0 +1,41 @@
+name: Data correction
+description: Report an incorrect title, mapping, link, image, video, or other game data issue.
+title: "[Data]: "
+labels:
+  - data correction
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a correction. Please include the game/title, what PinProf currently shows, the correction, and a source link.
+  - type: input
+    id: game_title
+    attributes:
+      label: Affected game/title
+      placeholder: "Example: Godzilla (Stern, 2021)"
+    validations:
+      required: true
+  - type: textarea
+    id: current
+    attributes:
+      label: What does PinProf currently show incorrectly?
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: What should it show instead?
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source link
+      placeholder: "https://..."
+    validations:
+      required: true
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot
+      description: Add a screenshot if it helps show the issue.

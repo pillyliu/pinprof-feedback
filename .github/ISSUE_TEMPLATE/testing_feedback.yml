@@ -1,0 +1,37 @@
+name: Testing feedback
+description: Share notes from trying PinProf on your device.
+title: "[Testing]: "
+labels:
+  - testing
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for trying PinProf and sharing notes.
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform
+      options:
+        - iOS
+        - Android
+        - Both
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device
+      placeholder: "Example: iPhone 15 Pro, Pixel 8"
+  - type: textarea
+    id: feedback
+    attributes:
+      label: Feedback
+      description: What did you notice while testing?
+    validations:
+      required: true
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots or screen recording
+      description: Drag images or video here if helpful.

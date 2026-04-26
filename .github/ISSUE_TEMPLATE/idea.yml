@@ -1,0 +1,22 @@
+name: Idea or suggestion
+description: Share an idea for PinProf.
+title: "[Idea]: "
+labels:
+  - idea
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Suggestions are welcome. PinProf is solo-run, so ideas may be reviewed as time allows.
+  - type: textarea
+    id: idea
+    attributes:
+      label: Idea
+      description: What would you like PinProf to do?
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why would this help?
+      description: A short example or use case is helpful.
